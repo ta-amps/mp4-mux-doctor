@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mp4-mux-doctor"
+version = "0.1.0"
+description = "Pure-Python ISO BMFF (moov/mdat/mvhd/mdhd/stts/ctts) MP4 container inspector, delivery auditor, EBU R128 loudness checker, and zero-reencode faststart remuxer."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "ta-amps" }]
+keywords = ["mp4", "isobmff", "faststart", "ffmpeg", "ebur128", "lufs", "video-qa"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+mp4-mux-doctor = "mp4_mux_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mp4_mux_doctor*"]
